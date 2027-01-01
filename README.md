@@ -3,8 +3,7 @@
 **I build models and agents, then measure whether they work.**
 Reinforcement learning, LLM applications and retrieval.
 
-[Portfolio](https://peeta-devaraj.github.io) · [Email](mailto:peetadevaraj@gmail.com)
-<!-- PLACEHOLDER: add "· [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)" to the line above -->
+[Portfolio](https://peeta-devaraj.github.io) · [LinkedIn](https://www.linkedin.com/in/peeta-devaraj/) · [Email](mailto:peetadevaraj@gmail.com)
 <!-- PLACEHOLDER: one line on education, e.g. "Degree, college, graduating YEAR" -->
 
 ## Selected work
